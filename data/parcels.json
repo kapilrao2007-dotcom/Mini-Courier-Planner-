@@ -1,0 +1,47 @@
+[
+  {
+    "parcel_id": "P1",
+    "customer": "Rahul",
+    "location": "A",
+    "weight": 2,
+    "value": 80,
+    "priority": "High",
+    "deadline_hour": 12
+  },
+  {
+    "parcel_id": "P2",
+    "customer": "Aman",
+    "location": "B",
+    "weight": 4,
+    "value": 60,
+    "priority": "Medium",
+    "deadline_hour": 15
+  },
+  {
+    "parcel_id": "P3",
+    "customer": "Rohit",
+    "location": "C",
+    "weight": 3,
+    "value": 100,
+    "priority": "High",
+    "deadline_hour": 11
+  },
+  {
+    "parcel_id": "P4",
+    "customer": "Mohit",
+    "location": "D",
+    "weight": 5,
+    "value": 50,
+    "priority": "Low",
+    "deadline_hour": 17
+  },
+  {
+    "parcel_id": "P5",
+    "customer": "Karan",
+    "location": "E",
+    "weight": 2,
+    "value": 70,
+    "priority": "Medium",
+    "deadline_hour": 14
+  }
+]
